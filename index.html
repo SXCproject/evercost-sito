@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EVERCOST Costruzioni – Impresa edile a Rimini</title>
+<meta name="description" content="EVERCOST Costruzioni: nuove costruzioni, ristrutturazioni, manutenzioni, case in legno e impianti fotovoltaici a Rimini e in Romagna.">
+<meta property="og:title" content="EVERCOST Costruzioni">
+<meta property="og:description" content="Impresa edile a Rimini: costruzioni, ristrutturazioni, manutenzioni.">
+<meta property="og:image" content="https://files.cdn-files-a.com/uploads/11264014/2000_gi-68dfa5539a78a.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&display=swap">
+<style>
+:root{--red:#C8102E;--red-d:#8E0B20;--yel:#F2B705;--ink:#1C1C1C;--mute:#4A4A4A;--sand:#F5F3EF;--line:#E6E2DA}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:'Archivo',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.5}
+img{max-width:100%;display:block}
+a{color:var(--red)}a:hover{color:var(--red-d)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.logo{text-decoration:none;display:inline-flex;flex-direction:column;align-items:center;gap:4px}
+.logo b{font-size:28px;font-weight:900;letter-spacing:.5px;line-height:1;color:var(--red)}
+.logo span{display:flex;align-items:center;gap:6px;font-size:9px;font-weight:800;letter-spacing:3px;color:var(--red)}
+.logo span i{width:16px;height:2px;background:var(--yel)}
+.logo.inv b,.logo.inv span{color:#fff}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;font-size:14px;font-weight:700}
+nav a{color:var(--ink);text-decoration:none;padding:8px 0}
+nav a:hover{color:var(--red)}
+nav a.cta{background:var(--red);color:#fff;padding:12px 20px;border-radius:4px}
+nav a.cta:hover{background:var(--red-d);color:#fff}
+.menu-btn{display:none;background:none;border:2px solid var(--ink);border-radius:4px;font:inherit;font-weight:800;padding:10px 14px;min-height:44px;cursor:pointer}
+@media (max-width:1000px){
+ .menu-btn{display:block}
+ nav{display:none;position:absolute;left:0;right:0;top:72px;background:#fff;flex-direction:column;align-items:stretch;padding:8px 24px 20px;border-bottom:1px solid var(--line)}
+ nav.open{display:flex}
+ nav a{padding:12px 0;border-bottom:1px solid var(--line)}
+ nav a.cta{text-align:center;margin-top:12px;border:0}
+}
+.hero{position:relative;min-height:640px;display:flex;align-items:center;color:#fff;background:#2a2a2a url("https://files.cdn-files-a.com/uploads/11264014/2000_gi-68dfa5539a78a.jpg") center/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:rgba(18,18,18,.58)}
+.hero .wrap{position:relative;padding-top:96px;padding-bottom:96px;width:100%}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:3px;color:var(--red);margin:0 0 16px}
+.eyebrow:before{content:"";width:32px;height:4px;background:var(--yel)}
+.hero .eyebrow{color:var(--yel)}
+h1{margin:0 0 20px;max-width:780px;font-size:clamp(40px,6vw,68px);line-height:1.02;font-weight:900}
+.hero p{margin:0;max-width:620px;font-size:20px;color:#F1EFEA}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-block;font-weight:800;font-size:16px;padding:16px 28px;border-radius:4px;text-decoration:none;border:2px solid transparent}
+.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:var(--red-d);color:#fff}
+.btn.ghost{border-color:#fff;color:#fff}.btn.ghost:hover{background:#fff;color:var(--ink)}
+section{padding:96px 0}
+h2{margin:0 0 16px;font-size:clamp(30px,4vw,42px);line-height:1.1;font-weight:900}
+.lead{font-size:17px;line-height:1.65;color:var(--mute);margin:0 0 16px}
+.split{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.split>*{flex:1 1 420px;min-width:0}
+.about-img{aspect-ratio:4/3;object-fit:cover;width:100%;border-bottom:8px solid var(--yel)}
+.facts{display:flex;flex-wrap:wrap;gap:32px;margin-top:24px}
+.facts div{display:flex;flex-direction:column}
+.facts strong{font-size:30px;font-weight:900;color:var(--red);line-height:1.1}
+.facts span{font-size:14px;font-weight:700;color:var(--mute)}
+.sand{background:var(--sand)}
+.grid4{display:flex;flex-wrap:wrap;gap:20px;margin-top:40px}
+.svc{flex:1 1 250px;background:#fff;padding:32px 28px;border-top:4px solid var(--red)}
+.svc .ic{width:52px;height:52px;background:var(--red);border-radius:4px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.svc h3{margin:0 0 10px;font-size:21px;font-weight:800}
+.svc p{margin:0;font-size:15px;line-height:1.6;color:var(--mute)}
+.cards{display:flex;flex-wrap:wrap;gap:24px;margin-top:40px}
+.card{flex:1 1 320px;max-width:calc(33.333% - 16px);min-width:280px;display:flex;flex-direction:column;gap:12px;text-align:left;background:none;border:0;padding:0;font:inherit;color:var(--ink);cursor:pointer}
+@media (max-width:1100px){.card{max-width:calc(50% - 12px)}}
+@media (max-width:700px){.card{max-width:100%}}
+.thumb{display:block;aspect-ratio:4/3;overflow:hidden;background:#EFECE6}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.04)}
+.card:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+.badge{align-self:flex-start;background:var(--yel);color:var(--ink);font-size:12px;font-weight:800;letter-spacing:1px;padding:5px 10px}
+.badge.dark{background:var(--ink);color:#fff}
+.ctitle{font-size:21px;font-weight:800}
+.cloc{font-size:15px;color:var(--mute)}
+.dark-sec{background:var(--ink);color:#fff}
+.dark-sec .eyebrow{color:var(--yel)}
+.dark-sec .cloc{color:#CFCBC2}
+.dark-sec .card{color:#fff}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:40px}
+.vid{margin:0;display:flex;flex-direction:column;gap:10px}
+.vid video{width:100%;aspect-ratio:16/9;background:#000;object-fit:cover}
+.vid figcaption{font-weight:700;font-size:15px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:40px}
+.tile{padding:0;border:0;background:#EFECE6;aspect-ratio:1/1;overflow:hidden;cursor:pointer}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.tile:hover img{transform:scale(1.05)}
+.contact{background:var(--red);color:#fff}
+.contact .eyebrow{color:#fff}
+.info{display:flex;flex-direction:column;gap:16px;font-size:17px}
+.info strong{display:block;font-size:13px;letter-spacing:2px;color:#FFE7A3}
+.info a{color:#fff}
+.maps{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.maps a{color:#fff;border:2px solid #fff;padding:10px 16px;border-radius:4px;font-weight:700;text-decoration:none;font-size:14px}
+.maps a:hover{background:#fff;color:var(--red)}
+form{background:#fff;color:var(--ink);padding:32px;border-radius:4px;display:flex;flex-direction:column;gap:16px}
+form h3{margin:0;font-size:22px;font-weight:800}
+.row{display:flex;flex-wrap:wrap;gap:16px}
+.row label{flex:1 1 180px}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700}
+input,textarea{font:inherit;font-weight:400;padding:12px;border:1px solid #BDB8AE;border-radius:4px}
+input:focus,textarea:focus{outline:2px solid var(--red);border-color:var(--red)}
+form button{align-self:flex-start;background:var(--red);color:#fff;border:0;font:inherit;font-weight:800;font-size:16px;padding:16px 28px;border-radius:4px;cursor:pointer}
+form button:hover{background:var(--red-d)}
+.note{font-size:13px;color:var(--mute);margin:0}
+footer{background:var(--ink);color:#CFCBC2;padding:48px 0}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+footer nav{display:flex;font-weight:400}
+footer nav a{color:#CFCBC2}
+@media (max-width:1000px){footer nav{display:flex;position:static;flex-direction:row;padding:0;background:none;border:0}footer nav a{border:0;padding:4px 0}}
+dialog{border:0;padding:0;background:transparent;max-width:min(1200px,94vw);max-height:92vh;overflow:visible}
+dialog::backdrop{background:rgba(10,10,10,.9)}
+.lb{position:relative;display:flex;align-items:center;justify-content:center}
+.lb img,.lb video{max-width:94vw;max-height:84vh;display:block;background:#000}
+.lb-cap{color:#fff;text-align:center;margin-top:10px;font-weight:700}
+.lb-btn{position:fixed;background:rgba(255,255,255,.12);color:#fff;border:0;width:52px;height:52px;border-radius:50%;font-size:26px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.lb-btn:hover{background:var(--red)}
+.lb-prev{left:16px;top:50%;transform:translateY(-50%)}.lb-next{right:16px;top:50%;transform:translateY(-50%)}.lb-close{right:16px;top:16px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<a href="#home" class="logo" aria-label="EVERCOST Costruzioni, torna all'inizio"><b>EVERCOST</b><span><i></i>COSTRUZIONI<i></i></span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav id="menu" aria-label="Menu principale">
+<a href="#chi-siamo">Chi siamo</a>
+<a href="#servizi">Servizi</a>
+<a href="#cantieri">I nostri cantieri</a>
+<a href="#programma">Lavori in programma</a>
+<a href="#video">Video</a>
+<a href="#archivio">Archivio</a>
+<a href="#contatti" class="cta">Contatti</a>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="hero" id="home">
+<div class="wrap">
+<p class="eyebrow">IMPRESA EDILE · RIMINI</p>
+<h1>Costruiamo oggi.<br>Per sempre.</h1>
+<p>Oltre due generazioni di esperienza nell'edilizia residenziale e pubblica. Diamo forma al tuo progetto con qualità e precisione, dal cantiere alla consegna.</p>
+<div class="btns">
+<a href="#contatti" class="btn red">Richiedi un preventivo</a>
+<a href="#cantieri" class="btn ghost">Guarda i cantieri</a>
+</div>
+</div>
+</div>
+
+<section id="chi-siamo">
+<div class="wrap split">
+<div>
+<p class="eyebrow">CHI SIAMO</p>
+<h2>Un'impresa solida, costruita sull'esperienza</h2>
+<p class="lead">Da oltre due generazioni costruiamo e ristrutturiamo edifici residenziali e opere pubbliche in Romagna. Puntiamo su soluzioni affidabili, innovative e sostenibili.</p>
+<p class="lead">Una squadra qualificata, tecnologie aggiornate e attenzione all'ambiente ci permettono di consegnare lavori di qualità nei tempi concordati.</p>
+<div class="facts">
+<div><strong>2 generazioni</strong><span>di esperienza</span></div>
+<div><strong>Rimini</strong><span>e tutta la Romagna</span></div>
+</div>
+</div>
+<img class="about-img" src="https://files.cdn-files-a.com/uploads/11264014/2000_gi-68df8ff71a1c3.jpg" alt="Un cantiere di EVERCOST Costruzioni" loading="lazy">
+</div>
+</section>
+
+<section id="servizi" class="sand">
+<div class="wrap">
+<p class="eyebrow">SERVIZI</p>
+<h2>Cosa facciamo</h2>
+<div class="grid4">
+<div class="svc"><div class="ic"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/></svg></div><h3>Costruzioni e ristrutturazioni</h3><p>Nuovi edifici e ristrutturazioni di immobili pubblici e privati, dalle fondamenta alla consegna.</p></div>
+<div class="svc"><div class="ic"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h3>Manutenzione</h3><p>Interventi programmati e urgenti per mantenere gli edifici sicuri ed efficienti nel tempo.</p></div>
+<div class="svc"><div class="ic"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7M5 10v11h14V10M5 14h14M5 18h14"/></svg></div><h3>Case in legno</h3><p>Abitazioni in legno su misura: costruzione rapida, ottimo isolamento e materiali naturali.</p></div>
+<div class="svc"><div class="ic"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="11" rx="1"/><path d="M3 14.5h18M9 9v11M15 9v11M12 2v3M5.6 4.6l1.5 1.5M18.4 4.6l-1.5 1.5"/></svg></div><h3>Impianti fotovoltaici</h3><p>Progettazione e installazione di impianti solari per abbattere i consumi e valorizzare l'immobile.</p></div>
+</div>
+</div>
+</section>
+
+<section id="cantieri">
+<div class="wrap">
+<p class="eyebrow">I NOSTRI CANTIERI</p>
+<h2>Lavori in corso e realizzati</h2>
+<p class="lead">Clicca su un cantiere per vedere tutte le foto e i video.</p>
+<div class="cards">
+<button class="card" data-gallery="c0" aria-label="Apri la galleria del cantiere Via Zanella, Rimini">
+<span class="thumb"><img src="https://files.cdn-files-a.com/uploads/11264014/800_68e797b22c801.jpg" alt="Cantiere Via Zanella, Rimini" loading="lazy"></span>
+<span class="badge">CANTIERE</span>
+<span class="ctitle">Via Zanella</span>
+<span class="cloc">Rimini · 13 foto</span>
+</button>
+<button class="card" data-gallery="c1" aria-label="Apri la galleria del cantiere Via Don Carlos, Rimini">
+<span class="thumb"><img src="https://files.cdn-files-a.com/uploads/11264014/800_gi-68ed05be514aa.jpg" alt="Cantiere Via Don Carlos, Rimini" loading="lazy"></span>
+<span class="badge">CANTIERE</span>
+<span class="ctitle">Via Don Carlos</span>
+<span class="cloc">Rimini · 1 foto</span>
+</button>
+<button class="card" data-gallery="c2" aria-label="Apri la galleria del cantiere Via Flaminia, Rimini">
+<span class="thumb"><img src="https://files.cdn-files-a.com/uploads/11264014/800_gi-68ed0647b60d8.jpg" alt="Cantiere Via Flaminia, Rimini" loading="lazy"></span>
+<span class="badge">CANTIERE</span>
+<span class="ctitle">Via Flaminia</span>
+<span class="cloc">Rimini · 1 foto</span>
+</button>
+<button class="card" data-gallery="c3" aria-label="Apri la galleria del cantiere Via Del Cigno, Rimini">
+<span class="thumb"><img src="https://files.cdn-files-a.com/uploads/11264014/800_68e7ca7c15203.jpg" alt="Cantiere Via Del Cigno, Rimini" loading="lazy"></span>
+<span class="badge">CANTIERE</span>
+<span class="ctitle">Via Del Cigno</span>
+<span class="cloc">Rimini · 22 foto</span>
+</button>
+<button class="card" data-gallery="c4" aria-label="Apri la galleria del cantiere Via Mantegazza, Rimini">
+<span class="thumb"><img src="https://files.cdn-files-a.com/uploads/11264014/800_gi-68e7cabedfc9b.jpg" alt="Cantiere Via Mantegazza, Rimini" loading="lazy"></span>
+<span class="badge">CANTIERE</span>
+<span class="ctitle">Via Mantegazza</span>
+<span class="cloc">Rimini · 1 foto</span>
+</button>
+<button class="card" data-gallery="c5" aria-label="Apri la galleria del cantiere Asilo nido, Gatteo (FC)">
+<span class="thumb"><img src="https://files.cdn-files-a.com/uploads/11264014/800_6968be0327974.jpg" alt="Cantiere Asilo nido, Gatteo (FC)" loading="lazy"></span>
+<span class="badge">CANTIERE</span>
+<span class="ctitle">Asilo nido</span>
+<span class="cloc">Gatteo (FC) · 14 foto · 2 video</span>
+</button>
+<button class="card" data-gallery="c6" aria-label="Apri la galleria del cantiere Via Togliatti, Santarcangelo di Romagna (RN)">
+<span class="thumb"><img src="https://files.cdn-files-a.com/uploads/11264014/800_6a5508a99dfe9.jpg" alt="Cantiere Via Togliatti, Santarcangelo di Romagna (RN)" loading="lazy"></span>
+<span class="badge">CANTIERE</span>
+<span class="ctitle">Via Togliatti</span>
+<span class="cloc">Santarcangelo di Romagna (RN) · 9 foto · 1 video</span>
+</button>
+</div>
+</div>
+</section>
+
+<section id="programma" class="dark-sec">
+<div class="wrap">
+<p class="eyebrow">LAVORI IN PROGRAMMA</p>
+<h2>I prossimi cantieri</h2>
+<div class="cards">
+<button class="card" data-gallery="p0" aria-label="Apri la galleria del cantiere Riqualificazione energetica, Codigoro (FE)">
+<span class="thumb"><img src="https://files.cdn-files-a.com/uploads/11264014/800_6968c2979d5d4.jpg" alt="Cantiere Riqualificazione energetica, Codigoro (FE)" loading="lazy"></span>
+<span class="badge dark">PROGRAMMATO</span>
+<span class="ctitle">Riqualificazione energetica</span>
+<span class="cloc">Codigoro (FE) · 1 foto</span>
+</button>
+<button class="card" data-gallery="p1" aria-label="Apri la galleria del cantiere Costruzione casa – Via Togliatti, Santarcangelo di Romagna (RN)">
+<span class="thumb"><img src="https://files.cdn-files-a.com/uploads/11264014/800_6a5507137883f.jpg" alt="Cantiere Costruzione casa – Via Togliatti, Santarcangelo di Romagna (RN)" loading="lazy"></span>
+<span class="badge dark">PROGRAMMATO</span>
+<span class="ctitle">Costruzione casa – Via Togliatti</span>
+<span class="cloc">Santarcangelo di Romagna (RN) · 5 foto</span>
+</button>
+</div>
+</div>
+</section>
+
+<section id="video" class="sand">
+<div class="wrap">
+<p class="eyebrow">VIDEO</p>
+<h2>I cantieri in movimento</h2>
+<div class="vids">
+<figure class="vid"><video controls preload="none" playsinline poster="https://files.cdn-files-a.com/uploads/11264014/2000_6968c09cdf5a1-thumbnail.jpg"><source src="https://cdn-media.f-static.net/uploads/11264014/normal_6968c09cdf5a1.mp4" type="video/mp4"></video><figcaption>Dai nostri archivi</figcaption></figure>
+<figure class="vid"><video controls preload="none" playsinline poster="https://files.cdn-files-a.com/uploads/11264014/2000_6968bec8523db-thumbnail.jpg"><source src="https://cdn-media.f-static.net/uploads/11264014/normal_6968bec8523db.mp4" type="video/mp4"></video><figcaption>Asilo nido Gatteo – Scavi e gettata</figcaption></figure>
+<figure class="vid"><video controls preload="none" playsinline poster="https://files.cdn-files-a.com/uploads/11264014/2000_6968bef0e9bc8-thumbnail.jpg"><source src="https://cdn-media.f-static.net/uploads/11264014/normal_6968bef0e9bc8.mp4" type="video/mp4"></video><figcaption>Asilo nido Gatteo – Pilastri e fondamenta</figcaption></figure>
+<figure class="vid"><video controls preload="none" playsinline poster="https://files.cdn-files-a.com/uploads/11264014/2000_6ae4ad3bd26c7-thumbnail.jpg"><source src="https://cdn-media.f-static.net/uploads/11264014/normal_6ae4ad3bd26c7.mp4" type="video/mp4"></video><figcaption>Via Togliatti, Santarcangelo</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="archivio">
+<div class="wrap">
+<p class="eyebrow">DAI NOSTRI ARCHIVI</p>
+<h2>I lavori di ieri</h2>
+<div class="tiles">
+<button class="tile" data-gallery="arch" data-index="0" aria-label="Apri foto 1 dell'archivio"><img src="https://files.cdn-files-a.com/uploads/11264014/2000_68e781ea08bda.jpg" alt="Foto dall'archivio dei lavori 1" loading="lazy"></button>
+<button class="tile" data-gallery="arch" data-index="1" aria-label="Apri foto 2 dell'archivio"><img src="https://files.cdn-files-a.com/uploads/11264014/2000_68e781e9197bd.jpg" alt="Foto dall'archivio dei lavori 2" loading="lazy"></button>
+<button class="tile" data-gallery="arch" data-index="2" aria-label="Apri foto 3 dell'archivio"><img src="https://files.cdn-files-a.com/uploads/11264014/2000_68e781ea2d8f1.jpg" alt="Foto dall'archivio dei lavori 3" loading="lazy"></button>
+<button class="tile" data-gallery="arch" data-index="3" aria-label="Apri foto 4 dell'archivio"><img src="https://files.cdn-files-a.com/uploads/11264014/2000_68e781e986b12.jpg" alt="Foto dall'archivio dei lavori 4" loading="lazy"></button>
+</div>
+</div>
+</section>
+
+
+<section id="contatti" class="contact">
+<div class="wrap split" style="align-items:flex-start">
+<div>
+<p class="eyebrow">CONTATTI</p>
+<h2>Parliamo del tuo progetto</h2>
+<div class="info">
+<div><strong>INDIRIZZO</strong>Via Flaminia 175/a – 47923 Rimini (RN)</div>
+<div><strong>TELEFONO</strong><a href="tel:+390541080277">+39 0541 080277</a></div>
+<div><strong>EMAIL</strong><a href="mailto:albainvestrn@gmail.com">albainvestrn@gmail.com</a></div>
+<div><strong>ORARI</strong>Lunedì – Venerdì, 08:00 – 18:00</div>
+<div class="maps">
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Via+Flaminia+175%2Fa+Rimini" target="_blank" rel="noopener">Google Maps</a>
+<a href="https://waze.com/ul?q=Via%20Flaminia%20175%2Fa%20Rimini" target="_blank" rel="noopener">Waze</a>
+</div>
+</div>
+</div>
+<form id="form">
+<h3>Richiedi un preventivo</h3>
+<div class="row">
+<label>Nome e cognome<input name="nome" type="text" required autocomplete="name"></label>
+<label>Telefono<input name="tel" type="tel" autocomplete="tel"></label>
+</div>
+<label>Email<input name="email" type="email" autocomplete="email"></label>
+<label>Descrivi il lavoro<textarea name="msg" rows="4" required></textarea></label>
+<button type="submit">Invia richiesta</button>
+<p class="note">Il pulsante apre il tuo programma di posta con il messaggio già scritto.</p>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<a href="#home" class="logo inv"><b>EVERCOST</b><span><i></i>COSTRUZIONI<i></i></span></a>
+<nav aria-label="Menu a piè di pagina"><a href="#chi-siamo">Chi siamo</a><a href="#servizi">Servizi</a><a href="#cantieri">Cantieri</a><a href="#contatti">Contatti</a></nav>
+<span>© 2026 EVERCOST Costruzioni</span>
+</div>
+</footer>
+
+<dialog id="lb" aria-label="Galleria">
+<div class="lb" id="lb-body"></div>
+<div class="lb-cap" id="lb-cap"></div>
+<button class="lb-btn lb-prev" id="lb-prev" aria-label="Precedente">‹</button>
+<button class="lb-btn lb-next" id="lb-next" aria-label="Successiva">›</button>
+<button class="lb-btn lb-close" id="lb-close" aria-label="Chiudi">×</button>
+</dialog>
+
+<script>
+const G={"c0": [{"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e797b22c801.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e798879b546.png"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7988795c1e.png"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7988795463.png"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e79887e19b3.png"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e79888e13e0.png"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7988913012.png"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e798891e6a9.png"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7988999af1.png"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7988af2af7.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7988c0457b.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7988c00fc5.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7988bd03ad.png"}], "c1": [{"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_gi-68ed05be514aa.jpg"}], "c2": [{"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_gi-68ed0647b60d8.jpg"}], "c3": [{"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca7c15203.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca183967a.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca183d3ef.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca18442e3.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca1983c0a.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca183ee66.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca19da9d0.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca19c2f60.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca1b409ac.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca1aee49f.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca1b408e9.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca1b79adb.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca1d26133.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca1cd46bd.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca1cb21d7.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca1d26240.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca1e29a25.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca1e703f9.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca1e975ff.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca1e53f60.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca1f52ed5.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e7ca1fa0954.jpg"}], "c4": [{"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_gi-68e7cabedfc9b.jpg"}], "c5": [{"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6968be0327974.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6968bec848a97.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6968bec84aa08.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6968bec84bdf3.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6968bec84d28f.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6968bec84e752.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6968bec84f9fb.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6968bec850ca2.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6968bef0eb8cc.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6968bef0eccb2.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6968bef0edff2.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6968bef0ef359.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6968bef0f062e.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6968bef0f1a14.jpg"}, {"t": "vid", "src": "https://cdn-media.f-static.net/uploads/11264014/normal_6968bec8523db.mp4", "poster": "https://files.cdn-files-a.com/uploads/11264014/2000_6968bec8523db-thumbnail.jpg", "cap": "Scavi e gettata"}, {"t": "vid", "src": "https://cdn-media.f-static.net/uploads/11264014/normal_6968bef0e9bc8.mp4", "poster": "https://files.cdn-files-a.com/uploads/11264014/2000_6968bef0e9bc8-thumbnail.jpg", "cap": "Pilastri e fondamenta"}], "c6": [{"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6a5508a99dfe9.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6a5508ba1e12b.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6a5508ba20077.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6a5508ba215e7.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6a5508ba23010.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6ae4aebcb3a3d.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6ae4aebcb5c79.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6ae4aebcb71af.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6ae4aebcb8851.jpg"}, {"t": "vid", "src": "https://cdn-media.f-static.net/uploads/11264014/normal_6ae4ad3bd26c7.mp4", "poster": "https://files.cdn-files-a.com/uploads/11264014/2000_6ae4ad3bd26c7-thumbnail.jpg", "cap": "Costruzione casa \u2013 Via Togliatti"}], "p0": [{"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6968c2979d5d4.jpg"}], "p1": [{"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6a5507137883f.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6a55072a16351.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6a55072a182b9.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6a55072a1976e.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_6a550757c1cb5.jpg"}], "arch": [{"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e781ea08bda.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e781e9197bd.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e781ea2d8f1.jpg"}, {"t": "img", "src": "https://files.cdn-files-a.com/uploads/11264014/2000_68e781e986b12.jpg"}]};
+const menuBtn=document.querySelector('.menu-btn'),menu=document.getElementById('menu');
+menuBtn.addEventListener('click',()=>{const o=menu.classList.toggle('open');menuBtn.setAttribute('aria-expanded',o)});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}));
+const lb=document.getElementById('lb'),body=document.getElementById('lb-body'),cap=document.getElementById('lb-cap');
+let cur=[],idx=0;
+function show(){const it=cur[idx];body.innerHTML='';
+ if(it.t==='vid'){const v=document.createElement('video');v.src=it.src;v.poster=it.poster;v.controls=true;v.autoplay=true;v.playsInline=true;body.appendChild(v)}
+ else{const im=document.createElement('img');im.src=it.src;im.alt='Foto '+(idx+1)+' di '+cur.length;body.appendChild(im)}
+ cap.textContent=(it.cap?it.cap+' · ':'')+(idx+1)+' / '+cur.length;
+ document.getElementById('lb-prev').style.display=document.getElementById('lb-next').style.display=cur.length>1?'flex':'none'}
+function open(key,i){cur=G[key];idx=i||0;show();lb.showModal()}
+document.querySelectorAll('[data-gallery]').forEach(b=>b.addEventListener('click',()=>open(b.dataset.gallery,+(b.dataset.index||0))));
+document.getElementById('lb-prev').onclick=()=>{idx=(idx-1+cur.length)%cur.length;show()};
+document.getElementById('lb-next').onclick=()=>{idx=(idx+1)%cur.length;show()};
+document.getElementById('lb-close').onclick=()=>lb.close();
+lb.addEventListener('close',()=>{body.innerHTML=''});
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')document.getElementById('lb-prev').click();if(e.key==='ArrowRight')document.getElementById('lb-next').click()});
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+ const b='Nome: '+f.get('nome')+'\nTelefono: '+f.get('tel')+'\nEmail: '+f.get('email')+'\n\n'+f.get('msg');
+ location.href='mailto:albainvestrn@gmail.com?subject='+encodeURIComponent('Richiesta preventivo dal sito')+'&body='+encodeURIComponent(b)});
+</script>
+</body>
+</html>
