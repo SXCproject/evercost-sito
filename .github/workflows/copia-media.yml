@@ -2,7 +2,7 @@ name: Copia foto e video nel repository
 on:
   push:
     branches: [main]
-    paths: [index.html]
+    paths: ['*.html', 'media-sources.txt']
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,19 +11,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Scarica foto e video e aggiorna i collegamenti
+      - name: Scarica i file mancanti in media
         run: |
           mkdir -p media
-          grep -oE 'https://(files\.cdn-files-a\.com|cdn-media\.f-static\.net)/uploads/11264014/[A-Za-z0-9_.-]+' index.html | sort -u > /tmp/lista.txt
-          echo "File da copiare: $(wc -l < /tmp/lista.txt)"
+          { grep -ohE 'https://(files\.cdn-files-a\.com|cdn-media\.f-static\.net)/uploads/11264014/[A-Za-z0-9_.-]+' *.html || true; cat media-sources.txt 2>/dev/null || true; } | sort -u > /tmp/lista.txt
+          echo "File da controllare: $(wc -l < /tmp/lista.txt)"
           while read -r url; do
+            [ -z "$url" ] && continue
             f="media/$(basename "$url")"
-            [ -s "$f" ] || curl -fsSL --retry 3 -o "$f" "$url" || echo "Non scaricato: $url"
+            [ -s "$f" ] || curl -fsSL --retry 3 -A "Mozilla/5.0" -o "$f" "$url" || echo "Non scaricato: $url"
           done < /tmp/lista.txt
-          while read -r url; do
-            f="media/$(basename "$url")"
-            if [ -s "$f" ]; then sed -i "s#${url}#${f}#g" index.html; fi
-          done < /tmp/lista.txt
+          for h in *.html; do
+            while read -r url; do
+              f="media/$(basename "$url")"
+              if [ -s "$f" ]; then sed -i "s#${url}#${f}#g" "$h"; fi
+            done < /tmp/lista.txt
+          done
       - name: Salva nel repository
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
